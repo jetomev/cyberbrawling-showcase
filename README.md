@@ -65,6 +65,5 @@ Made with the [Godot Engine](https://godotengine.org).
 
 ## About this page
 
-The text and screenshots on this page are © Kognog Labs LLC, shared under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the same licence as the game's art. The game's
-source is not public yet.
+© 2026 Kognog Labs LLC. All rights reserved: the game, and the text and screenshots on this page. The game is not open
+source; it will be sold on Steam.
