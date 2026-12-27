@@ -1,17 +1,17 @@
 # Cyberbrawling my way to love!
 
-<img alt="Built by a human and an AI" src="https://img.shields.io/badge/built%20by-human%20%2B%20AI-f9e2af?style=flat-square&labelColor=313244"> <img alt="Platform: Linux" src="https://img.shields.io/badge/platform-Linux-lightgrey?style=flat-square&labelColor=313244"> <img alt="Status: in development" src="https://img.shields.io/badge/status-in%20development-89b4fa?style=flat-square&labelColor=313244">
+<img alt="Built by a human and an AI" src="https://img.shields.io/badge/built%20by-human%20%2B%20AI-f9e2af?style=flat-square&labelColor=313244"> <img alt="Platform: Windows and Linux" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey?style=flat-square&labelColor=313244"> <img alt="Status: coming soon" src="https://img.shields.io/badge/status-coming%20soon-89b4fa?style=flat-square&labelColor=313244">
 
-**A side-scrolling street brawler for Linux, from Kognog Labs.** The mob has taken the one you love. You fight your
-way through ten levels of neon streets, rooftops and warehouses to get them back, with your fists, your feet and
-whatever the thugs drop.
+**A side-scrolling street brawler from Kognog Labs, coming soon to Steam for Windows and Linux.** The mob has taken
+the one you love. You fight your way through ten levels of neon streets, rooftops and warehouses to get them back,
+with your fists, your feet and whatever the thugs drop.
 
-> 🖥 **Where it runs:** **Linux** (any distribution; made on KognogOS, which is based on Arch Linux) · **a desktop is
-> needed** (any desktop, X11 or Wayland) · **it does not run on a plain text console** (a tty), because it is a
+> 🖥 **Where it runs:** **Windows** (64-bit Windows 10 or 11) and **Linux** (any distribution) · **on Linux a desktop
+> is needed** (any desktop, X11 or Wayland) · **it does not run on a plain text console** (a tty), because it is a
 > graphical game. Keyboard or game pad.
 
-This page shows the game. The game itself is not here: no code, no art files, no game files. It will be sold on
-Steam, and it ships with KognogOS 1.0.
+This page shows the game. The game itself is not here: no code, no art files, no game files. It is coming
+soon to Steam.
 
 ![Level 1, Neon Row: a fight on a rainy neon street](screenshots/01.png)
 
@@ -44,9 +44,7 @@ All ten levels can be played from start to finish, with the painted fighters, st
 player fights every level to check it can be won, and more than 660 automated tests guard the rest. Still to come:
 more of the painting (weapons in the hand, some moves), and polish from play-testing.
 
-- **Finished:** by March 2027.
-- **Steam:** planned for 2027, Linux first. The store page comes once the game is finished.
-- **KognogOS 1.0:** the game ships with it (April 2027).
+**Coming soon** to Steam, for Windows and Linux.
 
 ## How it is made
 
